@@ -1,0 +1,29 @@
+  apps:
+    overwatch: steam://rungameid/2357570
+    osu: "D:/osu!/osu!.exe"
+    browser: "C:/Program Files/Google/Chrome/Application/chrome.exe"
+    dota: steam://rungameid/570
+    roblox: roblox://
+    spotify: "C:/Users/Lehinskiy/AppData/Roaming/Spotify/Spotify.exe"
+    
+
+  voice:
+    model_path: "config/models/vosk-model-small-ru-0.22"
+    sample_rate: 16000
+
+  voice_commands:
+    "овер" : OPEN_OVERWATCH
+    "круги" : OPEN_OSU
+    "хром": OPEN_BROWSER
+    "дота": OPEN_DOTA
+    "роблокс": OPEN_ROBLOX
+    "музыка": OPEN_SPOTIFY
+    "выключись": STOP
+
+    "вперёд": NEXT_SONG
+    "назад": PREVIOUS_SONG
+    "стоп": STOP_SONG
+    "старт": STOP_SONG
+
+    "спать": DISABLE_LISTENING
+    "подъем": "ENABLE_LISTENING"
